@@ -1,10 +1,31 @@
 **Seting SoftRF - Oudie(IGC) as a FLARM device**
 
-![01-Info-ESP32.jpg](https://user-images.githubusercontent.com/724284/72875317-4bd29480-3cf4-11ea-850b-a5d17d90c28c.jpg)
+![01-Info-ESP32](https://user-images.githubusercontent.com/724284/72875317-4bd29480-3cf4-11ea-850b-a5d17d90c28c.jpg)
 
 
-![02-Setting-ESP32.jpg](https://user-images.githubusercontent.com/724284/72875385-71f83480-3cf4-11ea-8b05-a66b88472669.jpg)
+![02-Setting-ESP32](https://user-images.githubusercontent.com/724284/72875385-71f83480-3cf4-11ea-8b05-a66b88472669.jpg)
 
-![03-Oudie-Input.jpg](https://user-images.githubusercontent.com/724284/72875455-994f0180-3cf4-11ea-8e12-2fac2dc6a714.jpg)
+![03-Oudie-Input](https://user-images.githubusercontent.com/724284/72875455-994f0180-3cf4-11ea-8e12-2fac2dc6a714.jpg)
 
-![04-Oudie-Input-Bluetooth.jpg](https://user-images.githubusercontent.com/724284/72875585-da471600-3cf4-11ea-8425-3058648bbd71.jpg)
+![04-Oudie-Input-Bluetooth](https://user-images.githubusercontent.com/724284/72875585-da471600-3cf4-11ea-8425-3058648bbd71.jpg)
+
+![05-Oudie-Input-Bluetooth-Message](https://user-images.githubusercontent.com/724284/72875664-0c587800-3cf5-11ea-89c4-86f48ebaa218.jpg)
+
+![06-Oudie-Input-Bluetooth-parovani](https://user-images.githubusercontent.com/724284/72875752-3873f900-3cf5-11ea-94c6-e1a90736c052.jpg)
+
+![07-Oudie-Input-COM-port-Setting](https://user-images.githubusercontent.com/724284/72875775-49bd0580-3cf5-11ea-977f-240771c35ce0.jpg)
+
+![08-Oudie-Hardware](https://user-images.githubusercontent.com/724284/72875790-55103100-3cf5-11ea-9882-d9685e158721.jpg)
+
+![09-Oudie-Hardware-Device-select-type](https://user-images.githubusercontent.com/724284/72875812-61948980-3cf5-11ea-8b6a-bc2d5703e7af.jpg)
+
+![10-Oudie-Hardware](https://user-images.githubusercontent.com/724284/72875843-7244ff80-3cf5-11ea-851e-57bb47eb5ed3.jpg)
+
+![11-Oudie-Hardware-Serial](https://user-images.githubusercontent.com/724284/72875866-7d982b00-3cf5-11ea-9fda-fc37d9ef0dc3.jpg)
+
+![12-Oudie-Hardware-Terminal](https://user-images.githubusercontent.com/724284/72875881-8688fc80-3cf5-11ea-8d9d-eb426cf9fd9e.jpg)
+
+![13-Oudie-Hardware-Terminal-message](https://user-images.githubusercontent.com/724284/72875903-9274be80-3cf5-11ea-8a07-c13c67feabd7.jpg)
+
+
+
