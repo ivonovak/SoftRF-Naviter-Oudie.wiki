@@ -27,5 +27,29 @@
 
 ![13-Oudie-Hardware-Terminal-message](https://user-images.githubusercontent.com/724284/72875903-9274be80-3cf5-11ea-8a07-c13c67feabd7.jpg)
 
+![14-Oudie-Hardware-Terminal-okno](https://user-images.githubusercontent.com/724284/72876030-d9fb4a80-3cf5-11ea-8054-8ae2dee34bf7.jpg)
+
+![15-Oudie-Save-Setting](https://user-images.githubusercontent.com/724284/72876163-2d6d9880-3cf6-11ea-8730-4cef4cbf11cc.jpg)
+
+![16-Oudie-traffic-warning-1](https://user-images.githubusercontent.com/724284/72876177-38c0c400-3cf6-11ea-9a1a-bd9c2b0e707c.jpg)
+
+![17-Oudie-traffic-warning-2](https://user-images.githubusercontent.com/724284/72876194-424a2c00-3cf6-11ea-8275-14532400464c.jpg)
+
+![18-Oudie-Setting-Radar-Point](https://user-images.githubusercontent.com/724284/72876214-4aa26700-3cf6-11ea-833e-d0831ea1d77a.jpg)
+
+![19-Oudie-Setting-Radar-Point-Add](https://user-images.githubusercontent.com/724284/72876234-54c46580-3cf6-11ea-9bb4-a29e6c354b45.jpg)
+
+![20-Oudie-Setting-Radar-Point-Edit](https://user-images.githubusercontent.com/724284/72876252-5db53700-3cf6-11ea-85b9-b0f564fe9bf0.jpg)
+
+![21-Oudie-Setting-Radar](https://user-images.githubusercontent.com/724284/72876276-6f96da00-3cf6-11ea-9411-3bda21553c78.jpg)
+
+![22-Oudie-Setting-Radar](https://user-images.githubusercontent.com/724284/72876298-79204200-3cf6-11ea-8ad0-77522e7f2d88.jpg)
+
+![23-Oudie-info-GPS](https://user-images.githubusercontent.com/724284/72876314-81787d00-3cf6-11ea-85e4-b962f4aef6fc.jpg)
+
+
+
+
+
 
 
