@@ -28,8 +28,11 @@
 
 
 ## Oudie - Setting - Input  - Port Setting 
+
 1.Choose COM5 - Bluetooth
-2. Set Speed to 38400 ( >19200 ) . If speed is lower than 19200 no FLARM data is available on BT !!!!
+
+2.Set Speed to 38400 ( >19200 ) . If speed is lower than 19200 no FLARM data is available on BT !!!!
+
 
 ![07-Oudie-Input-COM-port-Setting](https://user-images.githubusercontent.com/724284/72875775-49bd0580-3cf5-11ea-977f-240771c35ce0.jpg)
 
